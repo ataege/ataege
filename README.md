@@ -1,24 +1,21 @@
 # Hi, I’m Ata Ege Asiltürk 👋
 
-**Backend Developer** and Computer Science student at Warsaw University of Technology.
+**Backend Developer | Node.js · TypeScript · NestJS**  
+Based in Warsaw, Poland · Computer Science student at Warsaw University of Technology.
 
-I build production APIs, microservices, and AI-enabled backend systems. My recent work spans NestJS, .NET, PostgreSQL/pgvector, Redis, RabbitMQ, Docker, and RAG workflows.
+I build production APIs, backend services, third-party integrations, and AI-enabled workflows. My experience spans professional and personal projects, with a focus on reliable delivery, automated testing, and maintainable systems.
 
-### What I’m focused on
+### Selected work
 
-- Reliable backend services and REST APIs
-- AI integrations, RAG, and vector search
-- Distributed systems, messaging, caching, and developer tooling
-
-### Selected public work
-
-- [libexpress](https://github.com/ataege/libexpress) — TypeScript decorators for structured Express applications
-- [fitproj](https://github.com/ataege/fitproj) — Go/Fiber API project with an organized backend structure
-- [magnetdi](https://github.com/ataege/magnetdi) — Lightweight TypeScript dependency-injection package
+- [XONAR](https://xonar.co/) — e-commerce project built in a two-person team (Nov 2025–Jan 2026); I owned the backend and Shopify integration.
+- [Academic Agent](https://github.com/ataege/academic-agent) — TypeScript agent prototype combining tool use, RAG, and synthetic academic data.
+- [Task Passport](https://github.com/ataege/ai-control-layer) — HackYeah 2026 team project exploring policy enforcement and auditability for AI agents.
+- [libexpress](https://github.com/ataege/libexpress) — TypeScript decorators for structured Express applications.
+- [magnetdi](https://github.com/ataege/magnetdi) — Lightweight TypeScript dependency-injection package.
 
 ### Core stack
 
-`TypeScript` · `Node.js` · `NestJS` · `.NET` · `PostgreSQL` · `Redis` · `RabbitMQ` · `Docker`
+`TypeScript` · `Node.js` · `NestJS` · `Express` · `.NET` · `PostgreSQL` · `Redis` · `RabbitMQ` · `Docker` · `Jest`
 
 ### Connect
 
